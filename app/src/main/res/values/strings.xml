@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">PasteBox</string>
+    <string name="nav_compose">Compose</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_fetch">Lookup</string>
+    <string name="nav_account">Account</string>
+    <string name="title_new_paste">New Paste</string>
+    <string name="title_paste_vault">Paste Vault</string>
+    <string name="title_fetch_paste">Fetch Paste</string>
+    <string name="title_account">Pastebin Account</string>
+    <string name="action_publish">Publish Paste</string>
+    <string name="action_copy_url">Copy Link</string>
+    <string name="action_copy_code">Copy Code</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_sign_in">Sign In</string>
+    <string name="action_sign_out">Sign Out</string>
+    <string name="error_missing_api_key">Pastebin API key is not configured. Set PASTEBIN_API_KEY in the Secrets panel in AI Studio.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "PasteBox",
+  "description": "Fast Pastebin client for creating, sharing, and organizing code and text snippets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
